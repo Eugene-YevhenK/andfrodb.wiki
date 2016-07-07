@@ -22,6 +22,6 @@ Use rebase! Use time tracker! Use TDD!
 
 - Remember! You can miss your mistakes, ask somebody to watch your code with a fresh look.
 
-- Do not forget to praise yourself, it is whery important to get positive emotion from work that you have done.
+- Do not forget to praise yourself, it is very important to get positive emotion from work that you have done.
 
 - Talk with others about new ideas.
