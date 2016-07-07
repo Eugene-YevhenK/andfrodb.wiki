@@ -26,3 +26,4 @@ Use rebase! Use time tracker! Use TDD!
 
 9. Talk with others about new ideas.
 
+10. If you compete task, mark in with 'ready for review'. If it assigned for many users, each must post '+' in comments. Last user must close task.
