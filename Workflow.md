@@ -1,6 +1,6 @@
 Use rebase! Use time tracker! Use TDD! 
 
-1 Steps:
+1) Steps:
    1. Take/create task.
    2. Create new branch.
    3. Create spec tests for feature.
@@ -10,9 +10,9 @@ Use rebase! Use time tracker! Use TDD!
    7. Merge branch.
    8. Celebrate.
 
-2 When creating a task in first line of description you must specify number of hours will be needed to make it. From optimistic to pessimistic forecast, like this: 3-6 (from 3 to 6 hours). Else you need to add label "new".
+2) When creating a task in first line of description you must specify number of hours will be needed to make it. From optimistic to pessimistic forecast, like this: 3-6 (from 3 to 6 hours). Else you need to add label "new".
 
-3 Set label 'in progress' when you take a task. 
+3) Set label 'in progress' when you take a task. 
 
 4 Track your time during the task. Try to make it in time, that has been set in task description. 
 
