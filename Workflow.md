@@ -1,4 +1,4 @@
-Use rebase! Use time tracker! Use TDD! 
+# Use rebase! Use time tracker! Use TDD! 
 
 1. Steps:
    1. Take/create task.
